@@ -16,10 +16,12 @@ to Netlify; a local submission will not be delivered.
 1. Create a Netlify site and connect this repository.
 2. Leave the base directory empty (the site is the repository root). Keep the build command empty
    and set the publish directory to `.`.
-3. Deploy. The HTML form is named `contact` and uses Netlify Forms; in the Netlify site dashboard,
-   enable Forms and configure the notification email under form notifications.
-4. Submit a test enquiry and confirm that it appears in Netlify Forms and reaches the configured
-   notification address.
+3. Deploy. Netlify Forms is enabled automatically for static HTML forms; no separate Forms toggle is
+   required. After this form is present in a deployment, open the site dashboard and confirm
+   `contact` appears under **Forms**.
+4. Under **Forms > Form notifications**, configure `steamx2026@gmail.com` as the notification
+   address. Submit a test enquiry and confirm that it appears in Netlify Forms and reaches that
+   address.
 5. Add `thesteamx.com` and `www.thesteamx.com` as custom domains in Netlify, then apply the DNS
    records shown in its dashboard.
 
