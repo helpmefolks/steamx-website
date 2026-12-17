@@ -207,3 +207,60 @@
     }
   });
 })();
+
+// Progress ticks and sending state. Purely visual: validation above is unchanged.
+(() => {
+  const form = document.querySelector('#contact-form');
+  if (!form) return;
+
+  const sections = form.querySelectorAll('.form-section');
+  const submitButton = form.querySelector('button[type="submit"]');
+  const filled = (selector) => Boolean(form.querySelector(selector)?.value.trim());
+  const checked = (selector) => Boolean(form.querySelector(`${selector}:checked`));
+
+  const isComplete = [
+    () => {
+      const email = form.querySelector('#contact-email');
+      const emailOk = email.value.trim() !== '' && !email.validity.typeMismatch;
+      return filled('#contact-name') && (emailOk || filled('#contact-phone'));
+    },
+    () => checked('[name="associatedWithInstitution"]'),
+    () => checked('[name="region"]'),
+    () => checked('#interest-options input'),
+    () => filled('#contact-message'),
+  ];
+
+  function updateProgress() {
+    sections.forEach((section, index) => {
+      section.classList.toggle('is-done', Boolean(isComplete[index]?.()));
+    });
+  }
+
+  form.addEventListener('input', updateProgress);
+  form.addEventListener('change', updateProgress);
+
+  // Runs after the validation listener, so a blocked submit is already prevented.
+  let sending = false;
+  form.addEventListener('submit', (event) => {
+    if (event.defaultPrevented || !submitButton) return;
+    if (sending) {
+      event.preventDefault();
+      return;
+    }
+    sending = true;
+    submitButton.classList.add('is-sending');
+    submitButton.setAttribute('aria-disabled', 'true');
+    form.setAttribute('aria-busy', 'true');
+  });
+
+  // Coming back with the Back button restores the page from cache: reset it.
+  window.addEventListener('pageshow', (event) => {
+    if (!event.persisted || !submitButton) return;
+    sending = false;
+    submitButton.classList.remove('is-sending');
+    submitButton.removeAttribute('aria-disabled');
+    form.removeAttribute('aria-busy');
+  });
+
+  updateProgress();
+})();
