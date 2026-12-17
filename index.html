@@ -29,7 +29,7 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="preload" as="image" href="assets/hero-1600.webp" imagesrcset="assets/hero-960.webp 960w, assets/hero-1600.webp 1600w, assets/hero-2400.webp 2400w" imagesizes="(min-width: 960px) min(100vw - 96px, 1200px), 112vw" />
+    <link rel="preload" as="image" href="assets/hero-1600.webp" imagesrcset="assets/hero-960.webp 960w, assets/hero-1600.webp 1600w, assets/hero-2400.webp 2400w" imagesizes="(min-width: 960px) 70vw, 100vw" />
     <link rel="stylesheet" href="styles.css" />
     <script src="config.js" defer></script>
     <script src="site.js" defer></script>
@@ -37,16 +37,26 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
+    <div class="decor" aria-hidden="true">
+      <span class="orb orb-coral"></span>
+      <span class="orb orb-sun"></span>
+      <span class="orb orb-green"></span>
+      <span class="orb orb-blue"></span>
+      <span class="orb orb-pink"></span>
+      <span class="orb orb-yellow"></span>
+      <span class="orb orb-coral2"></span>
+    </div>
+
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="index.html" aria-label="STEAMX home">
-          <img class="brand-mark" src="assets/steamx-mark.webp" alt="" width="56" height="42" />
+          <img class="brand-mark" src="assets/steamx-mark.webp" alt="" width="183" height="171" />
           <img
             class="brand-wordmark"
             src="assets/steamx-wordmark.webp"
             alt="STEAMX, Curiosity to Creation"
-            width="144"
-            height="48"
+            width="576"
+            height="138"
           />
         </a>
         <nav class="site-nav" aria-label="Main">
@@ -63,47 +73,73 @@
           <h1 class="hero-title" id="hero-title">
             The Future Needs <span class="mark">More</span> Than Technology.
           </h1>
-          <div class="hero-body stack-sm">
-            <p class="lead">
-              It needs imagination, creativity, compassion, and the courage to make a difference.
-            </p>
-            <p>
-              At STEAMX, we help children explore ideas, build confidence, and develop the skills
-              needed to shape a better future for people and the planet.
-            </p>
+          <p class="lead hero-lead">
+            It needs imagination, creativity, compassion, and the courage to make a difference.
+          </p>
+          <p class="hero-text">
+            At STEAMX, we help children explore ideas, build confidence, and develop the skills
+            needed to shape a better future for people and the planet.
+          </p>
+          <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="https://learn.thesteamx.com" data-lms-link>
               Log in with SteamX ID
               <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
           </div>
         </div>
-        <img
-          class="hero-art"
-          src="assets/hero-1600.webp"
-          srcset="assets/hero-960.webp 960w, assets/hero-1600.webp 1600w, assets/hero-2400.webp 2400w"
-          sizes="(min-width: 960px) min(100vw - 96px, 1200px), 112vw"
-          width="2400"
-          height="1350"
-          fetchpriority="high"
-          decoding="async"
-          alt="A child opening a glowing STEAMX door onto a world of rockets, drones, robots, wind turbines, art and nature"
-        />
+        <div class="hero-media">
+          <img
+            class="hero-art"
+            src="assets/hero-1600.webp"
+            srcset="assets/hero-960.webp 960w, assets/hero-1600.webp 1600w, assets/hero-2400.webp 2400w"
+            sizes="(min-width: 960px) 70vw, 100vw"
+            width="2400"
+            height="1350"
+            fetchpriority="high"
+            decoding="async"
+            alt="A child opening a glowing STEAMX door onto a world of rockets, drones, robots, wind turbines, art and nature"
+          />
+        </div>
       </section>
+
+      <!-- Disciplines ribbon (decorative) ----------------------------------- -->
+      <div class="ribbon" aria-hidden="true">
+        <div class="ribbon-track">
+          <div class="ribbon-set">
+            <span>Science</span><i class="c-orange"></i>
+            <span>Technology</span><i class="c-blue"></i>
+            <span>Engineering</span><i class="c-green"></i>
+            <span>Arts</span><i class="c-yellow"></i>
+            <span>Mathematics</span><i class="c-pink"></i>
+            <span>Nature</span><i class="c-green"></i>
+            <span>Humanity</span><i class="c-orange"></i>
+          </div>
+          <div class="ribbon-set">
+            <span>Science</span><i class="c-orange"></i>
+            <span>Technology</span><i class="c-blue"></i>
+            <span>Engineering</span><i class="c-green"></i>
+            <span>Arts</span><i class="c-yellow"></i>
+            <span>Mathematics</span><i class="c-pink"></i>
+            <span>Nature</span><i class="c-green"></i>
+            <span>Humanity</span><i class="c-orange"></i>
+          </div>
+        </div>
+      </div>
 
       <!-- Who we are -------------------------------------------------------- -->
       <section class="section wrap" aria-label="About STEAMX">
-        <div class="panel panel-split intro c-orange">
-          <p class="lead">
-            At STEAMX, we believe every child has the potential to shape the world in their own way.
-            We’re here to help them discover it.
+        <div class="intro" data-reveal>
+          <p class="intro-lead">
+            At STEAMX, we believe <em>every child</em> has the potential to shape the world in their
+            own way. We’re here to help them discover it.
           </p>
-          <p>
+          <p class="intro-text">
             We bring together science, technology, engineering, arts, mathematics, nature and
             humanity to make learning more creative, connected and meaningful.
           </p>
         </div>
 
-        <div class="panel panel-split borders c-green">
+        <div class="panel borders c-green" data-reveal>
           <div>
             <h2>Born across borders</h2>
             <p>
@@ -112,26 +148,45 @@
               we’re building a learning movement that knows no boundaries.
             </p>
           </div>
-          <div class="route" aria-hidden="true">
-            <span class="route-node">North America</span>
-            <span class="route-line"></span>
-            <span class="route-node">Asia</span>
-          </div>
+          <svg class="route" viewBox="0 0 480 220" aria-hidden="true">
+            <path id="route-arc" class="route-arc" d="M70 160 Q240 -10 410 160" />
+            <circle class="route-ring route-moving" cx="70" cy="160" r="12" />
+            <circle class="route-ring route-ring-b route-moving" cx="410" cy="160" r="12" />
+            <circle class="route-pin" cx="70" cy="160" r="12" />
+            <circle class="route-pin-core" cx="70" cy="160" r="5" />
+            <circle class="route-pin" cx="410" cy="160" r="12" />
+            <circle class="route-pin-core" cx="410" cy="160" r="5" />
+            <circle class="route-traveller route-static" cx="240" cy="75" r="9" />
+            <circle class="route-traveller route-moving" r="9">
+              <animateMotion
+                dur="7s"
+                repeatCount="indefinite"
+                keyPoints="0;1;0"
+                keyTimes="0;0.5;1"
+                calcMode="spline"
+                keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
+              >
+                <mpath href="#route-arc" />
+              </animateMotion>
+            </circle>
+            <text class="route-label" x="70" y="204" text-anchor="middle">North America</text>
+            <text class="route-label" x="410" y="204" text-anchor="middle">Asia</text>
+          </svg>
         </div>
 
-        <p class="panel statement c-yellow">
-          Because education shouldn’t just prepare children for the future. It should empower them
-          to create it.
+        <p class="statement" data-reveal>
+          Because education shouldn’t just prepare children for the future.
+          <span>It should empower them to create it.</span>
         </p>
       </section>
 
       <!-- What we believe --------------------------------------------------- -->
       <section class="section wrap" aria-labelledby="believe-title">
-        <header class="section-heading">
+        <header class="section-heading" data-reveal>
           <h2 id="believe-title"><span class="dot c-orange" aria-hidden="true"></span>What We Believe</h2>
           <p>We believe in nurturing the whole individual, not just developing skills.</p>
         </header>
-        <div class="tile-grid tile-grid-5">
+        <div class="tile-grid tile-grid-5" data-reveal-group>
           <article class="tile c-orange">
             <div class="tile-top" aria-hidden="true">
               <span class="tile-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.7-4.7" /></svg></span>
@@ -177,14 +232,14 @@
 
       <!-- What we do -------------------------------------------------------- -->
       <section class="section wrap" aria-labelledby="do-title">
-        <header class="section-heading">
+        <header class="section-heading" data-reveal>
           <h2 id="do-title"><span class="dot c-yellow" aria-hidden="true"></span>What We Do</h2>
           <p>
             We create hands-on, interdisciplinary learning experiences that connect knowledge with
             the world around us.
           </p>
         </header>
-        <div class="tile-grid tile-grid-3">
+        <div class="tile-grid tile-grid-3" data-reveal-group>
           <article class="tile c-orange">
             <div class="tile-top" aria-hidden="true">
               <span class="tile-icon"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 15h8" /></svg></span>
@@ -243,7 +298,7 @@
 
       <!-- Learning beyond the classroom ------------------------------------ -->
       <section class="section wrap" aria-labelledby="beyond-title">
-        <header class="section-heading">
+        <header class="section-heading" data-reveal>
           <h2 id="beyond-title"><span class="dot c-green" aria-hidden="true"></span>Learning Beyond the Classroom</h2>
           <p>
             We believe the future of education will be more flexible, personalised and
@@ -251,7 +306,7 @@
           </p>
         </header>
         <div class="beyond-grid">
-          <article class="panel beyond-main c-blue">
+          <article class="beyond-main" data-reveal>
             <p class="lead">
               That’s why we’re developing our own learning software to support students as they
               explore concepts, follow their curiosity and learn at their own pace.
@@ -273,7 +328,7 @@
               <span>Independent learners</span>
             </div>
           </article>
-          <div class="beyond-side">
+          <div class="beyond-side" data-reveal-group>
             <article class="panel limit-card c-orange">
               <h3>Learning shouldn’t be limited by</h3>
               <div class="chips">
@@ -290,8 +345,16 @@
       </section>
 
       <!-- Vision ------------------------------------------------------------ -->
-      <section class="section wrap vision-grid" aria-label="Our vision">
-        <article class="panel c-green">
+      <section class="section wrap vision-grid" aria-label="Our vision" data-reveal-group>
+        <article class="panel vision-card c-green">
+          <span class="vision-eyebrow" aria-hidden="true">
+            <svg viewBox="0 0 84 84">
+              <g class="vision-rays">
+                <path d="M42 4v10M42 70v10M4 42h10M70 42h10M15 15l7 7M62 62l7 7M15 69l7-7M62 22l7-7" />
+              </g>
+              <circle class="vision-sun" cx="42" cy="42" r="18" />
+            </svg>
+          </span>
           <h2>Our Vision</h2>
           <p class="lead">
             A generation that doesn’t just adapt to the future, but has the imagination, confidence
@@ -318,8 +381,11 @@
       </section>
 
       <!-- Closing ----------------------------------------------------------- -->
-      <section class="section wrap">
+      <section class="section wrap" data-reveal>
         <div class="closing">
+          <span class="closing-orb closing-orb-a" aria-hidden="true"></span>
+          <span class="closing-orb closing-orb-b" aria-hidden="true"></span>
+          <span class="closing-orb closing-orb-c" aria-hidden="true"></span>
           <h2>Because the future belongs to those who can think, create and care.</h2>
           <a class="btn btn-light btn-lg" href="contact.html">
             Get in touch
