@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
-    <meta name="theme-color" content="#ffe7e4" />
+    <meta name="theme-color" content="#fbfaf6" />
     <title>Contact STEAMX | Let’s Connect</title>
     <meta
       name="description"
@@ -20,13 +20,12 @@
     <meta property="og:url" content="https://thesteamx.com/contact.html" />
     <meta property="og:image" content="https://thesteamx.com/assets/og-image.jpg" />
     <meta property="og:image:alt" content="STEAMX — Curiosity to Creation" />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -36,200 +35,200 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <div class="site-shell">
-      <div class="decor" aria-hidden="true">
-        <span class="decor-orb decor-orb-large"></span>
-        <span class="decor-orb decor-orb-small"></span>
-        <span class="decor-orb decor-orb-bottom"></span>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="STEAMX home">
+          <img class="brand-mark" src="assets/steamx-mark.webp" alt="" width="56" height="42" />
+          <img
+            class="brand-wordmark"
+            src="assets/steamx-wordmark.webp"
+            alt="STEAMX, Curiosity to Creation"
+            width="144"
+            height="48"
+          />
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <a class="btn btn-ghost" href="contact.html" aria-current="page">Contact Us</a>
+          <a class="btn btn-primary" href="https://learn.thesteamx.com" data-lms-link>Log in</a>
+        </nav>
       </div>
-      <div class="site-container">
-        <header class="site-header">
-          <a class="brand" href="index.html" aria-label="STEAMX home">
-            <img class="brand-mark" src="assets/steamx-mark.webp" alt="" width="56" height="42" />
-            <img
-              class="brand-wordmark"
-              src="assets/steamx-wordmark.webp"
-              alt="STEAMX, Curiosity to Creation"
-              width="144"
-              height="48"
-            />
-          </a>
-          <nav class="site-nav" aria-label="Main">
-            <a class="button button-outline nav-button" href="about.html">About Us</a>
-            <a class="button button-dark nav-button" href="https://learn.thesteamx.com" data-lms-link>
-              Log in
-            </a>
-            <a class="button button-secondary nav-button" href="contact.html" aria-current="page">
-              Contact Us
-            </a>
-          </nav>
-        </header>
+    </header>
 
-        <main id="main" class="contact-layout">
-          <section class="contact-intro">
-            <h1>Let’s connect</h1>
-            <p class="contact-lead">Something brought you here. Let’s take it from there.</p>
-            <p class="contact-description">
-              Interested in bringing STEAMX to your school, exploring our programmes, collaborating
-              with us or simply learning more? Get in touch.
-            </p>
-            <ul class="steam-chips" aria-hidden="true">
-              <li><span class="chip-letter chip-science">S</span>Science</li>
-              <li><span class="chip-letter chip-technology">T</span>Technology</li>
-              <li><span class="chip-letter chip-engineering">E</span>Engineering</li>
-              <li><span class="chip-letter chip-arts">A</span>Arts</li>
-              <li><span class="chip-letter chip-maths">M</span>Maths</li>
-            </ul>
-          </section>
+    <main id="main" class="page">
+      <div class="wrap contact-layout">
+        <section class="contact-intro">
+          <h1>Let’s connect</h1>
+          <p class="contact-lead">Something brought you here. Let’s take it from there.</p>
+          <p class="contact-description">
+            Interested in bringing STEAMX to your school, exploring our programmes, collaborating
+            with us or simply learning more? Get in touch.
+          </p>
+          <ul class="steam-chips" aria-hidden="true">
+            <li><span class="chip-letter c-orange">S</span>Science</li>
+            <li><span class="chip-letter c-blue">T</span>Technology</li>
+            <li><span class="chip-letter c-green">E</span>Engineering</li>
+            <li><span class="chip-letter c-yellow">A</span>Arts</li>
+            <li><span class="chip-letter c-pink">M</span>Maths</li>
+          </ul>
+        </section>
 
-          <div class="contact-card">
-            <form
-              id="contact-form"
-              name="contact"
-              method="POST"
-              action="/thank-you.html"
-              data-netlify="true"
-              netlify-honeypot="bot-field"
-              novalidate
-            >
-              <input type="hidden" name="form-name" value="contact" />
-              <input type="hidden" id="role-value" name="role" value="" />
-              <input type="hidden" id="interests-value" name="interests" value="" />
-              <div hidden>
-                <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+        <div class="contact-card">
+          <form
+            id="contact-form"
+            name="contact"
+            method="POST"
+            action="/thank-you.html"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            novalidate
+          >
+            <input type="hidden" name="form-name" value="contact" />
+            <input type="hidden" id="role-value" name="role" value="" />
+            <input type="hidden" id="interests-value" name="interests" value="" />
+            <div hidden>
+              <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+            </div>
+
+            <section class="form-section">
+              <h2><span class="step-number c-blue">1</span>Your Details</h2>
+              <div class="form-field">
+                <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Your full name"
+                  required
+                  aria-describedby="name-error"
+                />
+                <p class="field-error" id="name-error" role="alert" hidden></p>
               </div>
-
-              <section class="form-section">
-                <h2><span class="step-number step-teal">1</span>Your Details</h2>
+              <div class="field-row">
                 <div class="form-field">
-                  <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+                  <label for="contact-email">Email Address (optional)</label>
                   <input
-                    id="contact-name"
-                    name="name"
-                    type="text"
-                    autocomplete="name"
-                    placeholder="Your full name"
-                    required
-                    aria-describedby="name-error"
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    aria-describedby="email-error contact-method-note"
                   />
-                  <p class="field-error" id="name-error" role="alert" hidden></p>
+                  <p class="field-error" id="email-error" role="alert" hidden></p>
                 </div>
-                <div class="field-row">
-                  <div class="form-field">
-                    <label for="contact-email">Email Address (optional)</label>
-                    <input
-                      id="contact-email"
-                      name="email"
-                      type="email"
-                      autocomplete="email"
-                      placeholder="you@example.com"
-                      aria-describedby="email-error contact-method-note"
-                    />
-                    <p class="field-error" id="email-error" role="alert" hidden></p>
-                  </div>
-                  <div class="form-field">
-                    <label for="contact-phone">Phone Number (optional)</label>
-                    <input
-                      id="contact-phone"
-                      name="phone"
-                      type="tel"
-                      autocomplete="tel"
-                      placeholder="Include country code"
-                      aria-describedby="phone-error email-error contact-method-note"
-                    />
-                    <p class="field-error" id="phone-error" role="alert" hidden></p>
-                  </div>
-                </div>
-                <p class="helper-note" id="contact-method-note">
-                  Please provide at least one contact method.
-                </p>
-              </section>
-
-              <section class="form-section">
-                <h2><span class="step-number step-yellow">2</span>About You</h2>
-                <fieldset class="choice-fieldset" aria-describedby="association-error">
-                  <legend>Are you associated with an institution or organisation?</legend>
-                  <div class="chip-options">
-                    <label class="choice-chip">
-                      <input type="radio" name="associatedWithInstitution" value="yes" />
-                      <span>Yes</span>
-                    </label>
-                    <label class="choice-chip">
-                      <input type="radio" name="associatedWithInstitution" value="no" />
-                      <span>No</span>
-                    </label>
-                  </div>
-                  <p class="field-error" id="association-error" role="alert" hidden></p>
-                </fieldset>
-
-                <div class="conditional-fields" id="organisation-field" hidden>
-                  <div class="form-field">
-                    <label for="organisation">Institution / Organisation Name</label>
-                    <input id="organisation" name="organisation" type="text" autocomplete="organization" />
-                  </div>
-                </div>
-                <fieldset class="choice-fieldset conditional-fields" id="role-field" hidden>
-                  <legend id="role-legend">Your Role</legend>
-                  <div class="chip-options" id="role-options"></div>
-                </fieldset>
-              </section>
-
-              <section class="form-section">
-                <h2><span class="step-number step-coral">3</span>Where Are You Based?</h2>
-                <fieldset class="region-fieldset" aria-describedby="region-error">
-                  <legend class="visually-hidden">Where are you based?</legend>
-                  <div class="region-options">
-                    <label class="region-option">
-                      <input type="radio" name="region" value="india" required />
-                      <span>India</span>
-                    </label>
-                    <label class="region-option">
-                      <input type="radio" name="region" value="north-america" />
-                      <span>Canada / United States</span>
-                    </label>
-                    <label class="region-option">
-                      <input type="radio" name="region" value="world" />
-                      <span>Rest of the World</span>
-                    </label>
-                  </div>
-                  <p class="field-error" id="region-error" role="alert" hidden></p>
-                </fieldset>
-              </section>
-
-              <section class="form-section">
-                <h2><span class="step-number step-magenta">4</span>What Are You Interested In?</h2>
-                <p class="interest-prompt" id="interest-prompt">
-                  Choose where you’re based above and we’ll show what’s on offer.
-                </p>
-                <fieldset class="interest-fieldset" id="interest-fieldset" hidden>
-                  <legend class="visually-hidden">Interested in</legend>
-                  <div class="interest-options" id="interest-options"></div>
-                  <p class="field-error" id="interests-error" role="alert" hidden></p>
-                </fieldset>
-              </section>
-
-              <section class="form-section">
-                <h2><span class="step-number step-navy">5</span>Anything Else?</h2>
                 <div class="form-field">
-                  <label for="contact-message">Optional message</label>
-                  <textarea
-                    id="contact-message"
-                    name="message"
-                    rows="4"
-                    placeholder="Tell us a little more…"
-                  ></textarea>
+                  <label for="contact-phone">Phone Number (optional)</label>
+                  <input
+                    id="contact-phone"
+                    name="phone"
+                    type="tel"
+                    autocomplete="tel"
+                    placeholder="Include country code"
+                    aria-describedby="phone-error email-error contact-method-note"
+                  />
+                  <p class="field-error" id="phone-error" role="alert" hidden></p>
                 </div>
-                <button class="button button-neo button-large" type="submit">Send message</button>
-              </section>
-            </form>
-            <p class="mail-fallback">
-              Prefer email?
-              <a href="mailto:hello@example.com" data-contact-email>Send us an email</a>.
-            </p>
-          </div>
-        </main>
-        <footer class="site-footer">© 2026 STEAMX</footer>
+              </div>
+              <p class="helper-note" id="contact-method-note">
+                Please provide at least one contact method.
+              </p>
+            </section>
+
+            <section class="form-section">
+              <h2><span class="step-number c-yellow">2</span>About You</h2>
+              <fieldset class="choice-fieldset" aria-describedby="association-error">
+                <legend>Are you associated with an institution or organisation?</legend>
+                <div class="chip-options">
+                  <label class="choice-chip">
+                    <input type="radio" name="associatedWithInstitution" value="yes" />
+                    <span>Yes</span>
+                  </label>
+                  <label class="choice-chip">
+                    <input type="radio" name="associatedWithInstitution" value="no" />
+                    <span>No</span>
+                  </label>
+                </div>
+                <p class="field-error" id="association-error" role="alert" hidden></p>
+              </fieldset>
+
+              <div class="conditional-fields" id="organisation-field" hidden>
+                <div class="form-field">
+                  <label for="organisation">Institution / Organisation Name</label>
+                  <input id="organisation" name="organisation" type="text" autocomplete="organization" />
+                </div>
+              </div>
+              <fieldset class="choice-fieldset conditional-fields" id="role-field" hidden>
+                <legend id="role-legend">Your Role</legend>
+                <div class="chip-options" id="role-options"></div>
+              </fieldset>
+            </section>
+
+            <section class="form-section">
+              <h2><span class="step-number c-orange">3</span>Where Are You Based?</h2>
+              <fieldset class="region-fieldset" aria-describedby="region-error">
+                <legend class="visually-hidden">Where are you based?</legend>
+                <div class="region-options">
+                  <label class="region-option">
+                    <input type="radio" name="region" value="india" required />
+                    <span>India</span>
+                  </label>
+                  <label class="region-option">
+                    <input type="radio" name="region" value="north-america" />
+                    <span>Canada / United States</span>
+                  </label>
+                  <label class="region-option">
+                    <input type="radio" name="region" value="world" />
+                    <span>Rest of the World</span>
+                  </label>
+                </div>
+                <p class="field-error" id="region-error" role="alert" hidden></p>
+              </fieldset>
+            </section>
+
+            <section class="form-section">
+              <h2><span class="step-number c-green">4</span>What Are You Interested In?</h2>
+              <p class="interest-prompt" id="interest-prompt">
+                Choose where you’re based above and we’ll show what’s on offer.
+              </p>
+              <fieldset class="interest-fieldset" id="interest-fieldset" hidden>
+                <legend class="visually-hidden">Interested in</legend>
+                <div class="interest-options" id="interest-options"></div>
+                <p class="field-error" id="interests-error" role="alert" hidden></p>
+              </fieldset>
+            </section>
+
+            <section class="form-section">
+              <h2><span class="step-number c-pink">5</span>Anything Else?</h2>
+              <div class="form-field">
+                <label for="contact-message">Optional message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell us a little more…"
+                ></textarea>
+              </div>
+              <button class="btn btn-primary btn-lg" type="submit">Send message</button>
+            </section>
+          </form>
+          <p class="mail-fallback">
+            Prefer email?
+            <a href="mailto:hello@example.com" data-contact-email>Send us an email</a>.
+          </p>
+        </div>
       </div>
-    </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© 2026 STEAMX</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="contact.html">Contact Us</a>
+          <a href="https://learn.thesteamx.com" data-lms-link>Log in</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>

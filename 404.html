@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
-    <meta name="theme-color" content="#ffe7e4" />
+    <meta name="theme-color" content="#fbfaf6" />
     <meta name="robots" content="noindex,follow" />
     <title>Page Not Found | STEAMX</title>
     <meta
@@ -18,13 +18,12 @@
     <meta property="og:url" content="https://thesteamx.com/404.html" />
     <meta property="og:image" content="https://thesteamx.com/assets/og-image.jpg" />
     <meta property="og:image:alt" content="STEAMX — Curiosity to Creation" />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -33,45 +32,48 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <div class="site-shell">
-      <div class="decor" aria-hidden="true">
-        <span class="decor-orb decor-orb-large"></span>
-        <span class="decor-orb decor-orb-small"></span>
-        <span class="decor-orb decor-orb-bottom"></span>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="STEAMX home">
+          <img class="brand-mark" src="assets/steamx-mark.webp" alt="" width="56" height="42" />
+          <img
+            class="brand-wordmark"
+            src="assets/steamx-wordmark.webp"
+            alt="STEAMX, Curiosity to Creation"
+            width="144"
+            height="48"
+          />
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <a class="btn btn-ghost" href="contact.html">Contact Us</a>
+          <a class="btn btn-primary" href="https://learn.thesteamx.com" data-lms-link>Log in</a>
+        </nav>
       </div>
-      <div class="site-container">
-        <header class="site-header">
-          <a class="brand" href="index.html" aria-label="STEAMX home">
-            <img class="brand-mark" src="assets/steamx-mark.webp" alt="" width="56" height="42" />
-            <img
-              class="brand-wordmark"
-              src="assets/steamx-wordmark.webp"
-              alt="STEAMX, Curiosity to Creation"
-              width="144"
-              height="48"
-            />
-          </a>
-          <nav class="site-nav" aria-label="Main">
-            <a class="button button-outline nav-button" href="about.html">About Us</a>
-            <a class="button button-dark nav-button" href="https://learn.thesteamx.com" data-lms-link>
-              Log in
-            </a>
-            <a class="button button-secondary nav-button" href="contact.html">Contact Us</a>
-          </nav>
-        </header>
-        <main id="main" class="not-found-card card">
+    </header>
+
+    <main id="main" class="page">
+      <div class="wrap">
+        <div class="message-card">
           <p class="eyebrow">404</p>
           <h1>Page not found</h1>
           <p>We couldn’t find the page you were looking for.</p>
-          <div class="not-found-actions">
-            <a class="button button-neo button-large" href="index.html">Back to home</a>
-            <a class="button button-secondary button-large" href="https://learn.thesteamx.com" data-lms-link>
-              Log in
-            </a>
+          <div class="message-actions">
+            <a class="btn btn-primary btn-lg" href="index.html">Back to home</a>
+            <a class="btn btn-ghost btn-lg" href="https://learn.thesteamx.com" data-lms-link>Log in</a>
           </div>
-        </main>
-        <footer class="site-footer">© 2026 STEAMX</footer>
+        </div>
       </div>
-    </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© 2026 STEAMX</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="contact.html">Contact Us</a>
+          <a href="https://learn.thesteamx.com" data-lms-link>Log in</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
