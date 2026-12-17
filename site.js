@@ -46,3 +46,4 @@
   document.documentElement.classList.add('reveal-on');
   targets.forEach((target) => observer.observe(target));
 })();
+
