@@ -141,14 +141,15 @@
               </div>
               <div class="field-row">
                 <div class="form-field">
-                  <label for="contact-email">Email Address (optional)</label>
+                  <label for="contact-email">Email Address <span class="req" aria-hidden="true">*</span></label>
                   <input
                     id="contact-email"
                     name="email"
                     type="email"
                     autocomplete="email"
                     placeholder="you@example.com"
-                    aria-describedby="email-error contact-method-note"
+                    required
+                    aria-describedby="email-error"
                   />
                   <p class="field-error" id="email-error" role="alert" hidden></p>
                 </div>
@@ -160,14 +161,11 @@
                     type="tel"
                     autocomplete="tel"
                     placeholder="Include country code"
-                    aria-describedby="phone-error email-error contact-method-note"
+                    aria-describedby="phone-error"
                   />
                   <p class="field-error" id="phone-error" role="alert" hidden></p>
                 </div>
               </div>
-              <p class="helper-note" id="contact-method-note">
-                Please provide at least one contact method.
-              </p>
             </section>
 
             <section class="form-section">

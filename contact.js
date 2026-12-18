@@ -42,7 +42,6 @@
   const phoneInput = form.querySelector('#contact-phone');
   const organisationInput = form.querySelector('#organisation');
   const messageInput = form.querySelector('#contact-message');
-  const contactMethodNote = form.querySelector('#contact-method-note');
   const roleValue = form.querySelector('#role-value');
   const interestValue = form.querySelector('#interests-value');
   const organisationField = form.querySelector('#organisation-field');
@@ -143,7 +142,6 @@
   function clearContactMethodError() {
     clearError('email-error', [emailInput]);
     clearError('phone-error', [phoneInput]);
-    contactMethodNote.hidden = false;
   }
 
   emailInput.addEventListener('input', clearContactMethodError);
@@ -167,21 +165,13 @@
       firstInvalid = nameInput;
     }
 
-    const hasEmail = emailInput.value.length > 0;
-    const hasPhone = phoneInput.value.length > 0;
-    if (hasEmail && emailInput.validity.typeMismatch) {
+    if (!emailInput.value) {
+      showError('email-error', 'Please provide your email address.', [emailInput]);
+      firstInvalid ||= emailInput;
+    } else if (emailInput.validity.typeMismatch) {
       showError('email-error', 'That email address does not look right.', [emailInput]);
       firstInvalid ||= emailInput;
-    } else if (!hasEmail && !hasPhone) {
-      showError(
-        'email-error',
-        'Please provide an email address or phone number.',
-        [emailInput, phoneInput],
-      );
-      firstInvalid ||= emailInput;
     }
-    contactMethodNote.hidden =
-      (hasEmail && emailInput.validity.typeMismatch) || (!hasEmail && !hasPhone);
 
     const selectedRegion = form.querySelector('[name="region"]:checked');
     if (!selectedRegion) {
@@ -222,7 +212,7 @@
     () => {
       const email = form.querySelector('#contact-email');
       const emailOk = email.value.trim() !== '' && !email.validity.typeMismatch;
-      return filled('#contact-name') && (emailOk || filled('#contact-phone'));
+      return filled('#contact-name') && emailOk;
     },
     () => checked('[name="associatedWithInstitution"]'),
     () => checked('[name="region"]'),
